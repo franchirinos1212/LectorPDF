@@ -14,7 +14,7 @@ final class LibraryViewModel: ObservableObject {
     private let itemsStorageKey = "lector_pdf_items_v1"
     private let settingsStorageKey = "lector_pdf_settings_v1"
 
-    static var pdfsDirectory: URL {
+    nonisolated static var pdfsDirectory: URL {
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
         let dir = docs.appendingPathComponent("PDFs", isDirectory: true)
         if !FileManager.default.fileExists(atPath: dir.path) {
