@@ -1,0 +1,33 @@
+name: LectorPDF
+options:
+  bundleIdPrefix: com.ejemplo
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    PRODUCT_NAME: LectorPDF
+    DEVELOPMENT_LANGUAGE: es
+    TARGETED_DEVICE_FAMILY: "1,2"
+
+targets:
+  LectorPDF:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: LectorPDF
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        INFOPLIST_FILE: LectorPDF/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.ejemplo.LectorPDF
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "1.0.0"
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        CODE_SIGN_STYLE: Automatic
